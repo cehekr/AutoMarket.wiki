@@ -5,3 +5,40 @@ Author: Maria Rantanen
 Date: 17/04/2024  
 Version: 1.0  
 Description: Sovellus autojen myyntiin, ostoon ja vaihtoon 
+
+## Etusivu  
+
+- 10 viimeisintä ilmoitusta  
+- Haku  
+- Valikko 
+
+
+## Sivut   
+
+Etusivu  
+Listaus myynti-ilmoituksista (lajittelu valitun kriteerin mukaan)  
+Autokaupat  
+Asiakaspalvelu  
+
+## Listaus
+
+-Kuvat  
+-Ajoneuvon tiedot  
+-Tarkat tiedot  
+-Myyjän tiedot  
+-yhdeydenottolomake  
+
+## Hakulomake
+
+-Ajoneuvo  
+-Tyyppi  
+-Moottori  
+-Malli  
+-Merkki    
+-Vuosimalli  
+-Polttoaine  
+-Väri  
+-Hinta  
+-Kilometrit  
+-Vaihteisto  
+-Varusteet  
