@@ -8,17 +8,17 @@ Description: Sovellus autojen myyntiin, ostoon ja vaihtoon
 
 ## Etusivu  
 
-- 10 viimeisintä ilmoitusta  
-- Haku  
-- Valikko 
+-10 viimeisintä ilmoitusta  
+-Haku  
+-Valikko 
 
 
 ## Sivut   
 
-Etusivu  
-Listaus myynti-ilmoituksista (lajittelu valitun kriteerin mukaan)  
-Autokaupat  
-Asiakaspalvelu  
+-Etusivu  
+-Listaus myynti-ilmoituksista (lajittelu valitun kriteerin mukaan)  
+-Autokaupat  
+-Asiakaspalvelu  
 
 ## Listaus
 
